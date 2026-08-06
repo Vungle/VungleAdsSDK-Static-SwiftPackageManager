@@ -1,0 +1,1 @@
+# VungleAdsSDK-Static-SwiftPackageManager
