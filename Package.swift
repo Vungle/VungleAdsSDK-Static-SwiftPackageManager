@@ -20,13 +20,13 @@ let package = Package(
     targets: [
         .binaryTarget(
                     name: "VungleAdsSDK",
-                    url: "https://vungle2-cdn-prod.s3.amazonaws.com/sdks/ios/SwiftPackageManager/VungleAds-7.7.3.zip",
-                    checksum: "aba2b6ae895521b46ce3499fed27821822f04e2e5cec57b20bb99a598e7ea3c3"
+                    url: "https://vungle2-cdn-prod.s3.amazonaws.com/sdks/ios/SwiftPackageManager/VungleAds-7.8.1.zip",
+                    checksum: "3c5822b3ddddd8a6e83be2270ca6ed71d12a267151421f7615b408be4afd5fcb"
         ),
         .binaryTarget(
                     name: "VungleAdsStaticSDK",
-                    url: "https://vungle2-cdn-prod.s3.amazonaws.com/sdks/ios/SwiftPackageManager/VungleAds-7.7.3-static.zip",
-                    checksum: "d300a5ced3504f0538b9675f542d206a13202b315f11478cda31b12e4a4029f4"
+                    url: "https://vungle2-cdn-prod.s3.amazonaws.com/sdks/ios/SwiftPackageManager/VungleAds-7.8.1-static.zip",
+                    checksum: "36ed8732a9f1a58d057fb3603d5a84bdc53d5de68645d3ca3e4181ab801f2a90"
         )
     ]
 )
